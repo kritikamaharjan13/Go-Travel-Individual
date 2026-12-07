@@ -1,4 +1,4 @@
-# Go Travel Nepal — Admin Dashboard & Role-Based Auth Portfolio
+# Go Travel Nepal-User, Admin Dashboard & Role-Based Auth
 
 A focused portfolio repository extracted from the **Go Travel Nepal** group capstone project. This repository highlights the **Admin Dashboard (full CRUD & analytics)**, **role-based Login**, and the **User Dashboard landing page**.
 
@@ -8,7 +8,7 @@ A focused portfolio repository extracted from the **Go Travel Nepal** group caps
   - Base dashboard layout, navigation bar, hero section, Bagmati Province interactive hover map (`MapSection.jsx`), travel categories (`TravelCategories.jsx`), and footer were developed collaboratively across the team.
   - **Weather Section (`WeatherSection.jsx`):** Implemented with OpenWeatherMap integration (Prashamsa Ghimire / team frontend).
   - **Recommended Itineraries (`RecommendedItineraries.jsx`, `RecommendedCard.jsx`, `recommendedItineraries.js`):** Developed by teammate **Prashamsa Ghimire** and adapted in this portfolio copy to show a summary preview modal instead of navigating to excluded detail pages.
-  - 
+
 - **Complete Admin Dashboard & Navigation:** Built the admin layout shell (`AdminDashboard.jsx`), protected `/admin/*` routing (`AdminProtectedRoute`), and sidebar navigation.
 - **Admin Analytics & Overview (`AdminDashboardSection.jsx`):** Implemented real-time summary statistics (users, destinations, hotels, generated itineraries), Recharts visualizations (destinations per district bar chart and travel category pie chart), recent contact messages feed, and admin activity log feed.
 - **Full Admin CRUD Modules:**
@@ -39,5 +39,3 @@ A focused portfolio repository extracted from the **Go Travel Nepal** group caps
 
 - **Frontend:** React 19, Vite, React Router DOM, Axios, Recharts, SweetAlert2, Font Awesome
 - **Backend:** FastAPI, SQLAlchemy, PostgreSQL (psycopg2), Python-JOSE (JWT), Bcrypt, SlowAPI, Pydantic
-
----
