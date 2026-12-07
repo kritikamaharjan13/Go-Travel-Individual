@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+backend/.venv/
+.venv/
+
+# Python cache & tests
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Build output
+dist/
+dist-ssr/
+
+# Environment variables
+.env
+
+# OS / Editor
+.DS_Store
+*.local
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+
+*.pyo
+.coverage
+htmlcov/
