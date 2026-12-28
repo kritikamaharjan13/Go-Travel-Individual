@@ -39,3 +39,62 @@ A focused portfolio repository extracted from the **Go Travel Nepal** group caps
 
 - **Frontend:** React 19, Vite, React Router DOM, Axios, Recharts, SweetAlert2, Font Awesome
 - **Backend:** FastAPI, SQLAlchemy, PostgreSQL (psycopg2), Python-JOSE (JWT), Bcrypt, SlowAPI, Pydantic
+
+---
+
+## Local Setup
+
+### Prerequisites
+- Node.js and npm
+- Python
+- PostgreSQL
+
+### 1. Backend Setup
+
+```bash
+cd backend
+python -m venv .venv
+```
+
+Activate the virtual environment:
+
+```bash
+# Windows PowerShell
+.\.venv\Scripts\Activate.ps1
+
+# macOS/Linux
+source .venv/bin/activate
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Create a `.env` file using `.env.example` and configure your database connection and required environment variables.
+
+Start the backend:
+
+```bash
+uvicorn app.main:app --reload
+```
+
+### 2. Frontend Setup
+
+Open a new terminal:
+
+```bash
+cd frontend
+npm install
+```
+
+Create a `.env` file and configure the required environment variables.
+
+Start the frontend:
+
+```bash
+npm run dev
+```
+
+### 3. Access the Application
